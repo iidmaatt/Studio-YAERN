@@ -88,17 +88,17 @@ img {
 /* HEADER */
 
 header {
-  min-height: 68px;
-  padding: 0 50px;
+  min-height: 150px;
+  padding: 12px 50px 18px;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  position: absolute;
-  top: 0;
-  left: 0;
+  gap: 5px;
+  position: relative;
   width: 100%;
   z-index: 20;
-  background: transparent;
+  background: var(--dark);
   border-bottom: none;
 }
 .nav-area {

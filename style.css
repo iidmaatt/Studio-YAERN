@@ -88,7 +88,7 @@ img {
 /* HEADER */
 
 header {
-  min-height: 125px;
+  min-height: 115px;
   padding: 8px 50px 12px;
   display: flex;
   flex-direction: column;

@@ -54,7 +54,7 @@
 .portfolio-hero-image {
   position: absolute;
   inset: 0 0 0 34%;
-  z-index: -2;
+  z-index: 0;
   background:
     linear-gradient(90deg, var(--portfolio-dark) 0%, rgba(25,20,17,.76) 25%, rgba(25,20,17,.12) 100%),
     linear-gradient(0deg, rgba(25,20,17,.68), transparent 55%),
@@ -66,12 +66,14 @@
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   background: linear-gradient(90deg, var(--portfolio-dark) 0%, rgba(25,20,17,.72) 43%, transparent 100%);
   pointer-events: none;
 }
 
 .portfolio-hero-content {
+  position: relative;
+  z-index: 1;
   min-height: 690px;
   display: flex;
   flex-direction: column;

@@ -3,7 +3,7 @@
       en: {
         navStudio: "Studio",
         navServices: "Services",
-        navWork: "Work",
+        navWork: "Portfolio",
         navApproach: "Approach",
         navContact: "Contact",
 
@@ -12,7 +12,7 @@
         heroLabel: "A different perspective",
         heroTitle: 'Digital experiences with a <em>distinct</em> point of view.',
         heroDescription: "We design and build distinctive digital experiences that bring brands to life and turn first impressions into lasting connections.",
-        heroButton: "Explore our work",
+        heroButton: "Explore the portfolio",
         heroImageCaption: "Designed for what comes next",
 
         introText: "Thoughtful design is not just about how things look. It is about how they make people feel.",
@@ -44,7 +44,7 @@
         eloraDescription: "A calm and contemporary brand experience combining visual softness with clear functionality.",
         conceptLabel: "Independent concept project",
 
-        approachLabel: "04 / The process",
+        approachLabel: "03 / The process",
         approachTitle: 'From first thought<br>to <em>final detail.</em>',
         approachIntro: "Every successful project starts with understanding. We keep the process clear, collaborative and focused on what matters.",
         step1Title: "Discover",
@@ -58,7 +58,7 @@
 
       
 
-        contactLabel: "05 / Start a conversation",
+        contactLabel: "04 / Start a conversation",
         contactTitle: "Let's create<br>something <em>distinct.</em>",
         contactText: "Have a project in mind or simply want to explore an idea? We'd love to hear what you're thinking.",
 
@@ -89,7 +89,7 @@
       fi: {
         navStudio: "Studio",
         navServices: "Palvelut",
-        navWork: "Työt",
+        navWork: "Portfolio",
         navApproach: "Työtapa",
         navContact: "Yhteystiedot",
 
@@ -98,7 +98,7 @@
         heroLabel: "Uusi näkökulma",
         heroTitle: 'Digitaalisia kokemuksia <em>omaleimaisella</em> otteella.',
         heroDescription: "Suunnittelemme ja toteutamme persoonallisia digitaalisia kokemuksia, jotka tuovat brändit esiin ja muuttavat ensivaikutelmat pysyviksi mielikuviksi.",
-        heroButton: "Tutustu töihimme",
+        heroButton: "Tutustu portfolioon",
         heroImageCaption: "Suunniteltu tulevaisuutta varten",
 
         introText: "Harkittu design ei kerro vain siitä, miltä jokin näyttää. Se kertoo siitä, miltä se tuntuu.",
@@ -130,7 +130,7 @@
         eloraDescription: "Rauhallinen ja moderni brändikokemus, jossa visuaalinen pehmeys yhdistyy selkeään toiminnallisuuteen.",
         conceptLabel: "Itsenäinen konseptiprojekti",
 
-        approachLabel: "04 / Työskentelytapa",
+        approachLabel: "03 / Työskentelytapa",
         approachTitle: 'Ensimmäisestä ajatuksesta<br><em>viimeiseen yksityiskohtaan.</em>',
         approachIntro: "Jokainen onnistunut projekti alkaa ymmärryksestä. Pidämme yhteistyön selkeänä, osallistavana ja olennaiseen keskittyvänä.",
         step1Title: "Tutustuminen",
@@ -142,7 +142,7 @@
         step4Title: "Julkaisu",
         step4Text: "Viimeistelemme yksityiskohdat, testaamme käyttökokemuksen ja valmistelemme sivuston julkaisuun.",
 
-        contactLabel: "05 / Aloitetaan keskustelu",
+        contactLabel: "04 / Aloitetaan keskustelu",
         contactTitle: 'Luodaan jotain <em>omaleimaista.</em>',
         contactText: "Onko sinulla projekti mielessä tai haluatko vain tutkia uutta ideaa? Kuulemme mielellämme ajatuksistasi.",
       contactFormIntro: "Kerro meille projektistasi",

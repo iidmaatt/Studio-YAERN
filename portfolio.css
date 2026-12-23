@@ -610,3 +610,37 @@
     transform: none;
   }
 }
+
+/* Portfolio language selector */
+.portfolio-page .language-switch {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: 26px;
+  white-space: nowrap;
+}
+.portfolio-page .language-switch button {
+  appearance: none;
+  border: 0;
+  padding: 5px 0;
+  background: transparent;
+  color: var(--portfolio-muted);
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: .12em;
+  cursor: pointer;
+}
+.portfolio-page .language-switch button.active {
+  color: var(--portfolio-ivory);
+  font-weight: 700;
+}
+.portfolio-page .language-switch span {
+  color: rgba(182,169,154,.5);
+  font-size: 10px;
+}
+@media (max-width: 700px) {
+  .portfolio-page .language-switch {
+    margin: 18px 0 0;
+    justify-content: flex-end;
+  }
+}

@@ -192,7 +192,7 @@ formNote: "Palaamme asiaan mahdollisimman pian.",
       });
 
       try {
-        localStorage.setItem("auvren-language", selected);
+        localStorage.setItem("yaern-language", selected);
       } catch (error) {
         // Language switching still works if browser storage is unavailable.
       }
@@ -223,7 +223,7 @@ formNote: "Palaamme asiaan mahdollisimman pian.",
     let savedLanguage = "en";
 
     try {
-      savedLanguage = localStorage.getItem("auvren-language") || "en";
+      savedLanguage = localStorage.getItem("yaern-language") || "en";
     } catch (error) {
       savedLanguage = "en";
     }
